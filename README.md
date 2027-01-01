@@ -37,6 +37,10 @@ Le cours est en français et part de zéro. Il n'y a rien à connaître avant de
 | [`lecon_14`](lecon_14) | Les variables locales |
 | [`lecon_15`](lecon_15) | Découper un problème |
 | [`lecon_16`](lecon_16) | Tester ses fonctions |
+| [`lecon_17`](lecon_17) | Les listes |
+| [`lecon_18`](lecon_18) | Les listes, suite |
+| [`lecon_19`](lecon_19) | Les tuples |
+| [`lecon_20`](lecon_20) | Les dictionnaires |
 
 ## Les mini-projets
 
